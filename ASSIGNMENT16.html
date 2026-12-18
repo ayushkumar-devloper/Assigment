@@ -3,25 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Assignment 16</title>
+    <title>Assignment 16 - Course Feedback Form</title>
 </head>
 <body>
-    <div>
-<label>Course:<select name="course">
-    <option value="select">Select Course</option>
-    <option value="ECE">ECE</option>
-    <option value="B.Tech">B.Tech</option>
-    <option value="M.Tech">M.Tech</option>
-    <option value="BCA">BCA</option>
-    <option value="MCA">MCA</option>
-</select></label>
-<br><br>
-<label>Feedback:</label><br>
-<textarea name="feedback" rows="5" cols="30" placeholder="Write here..."></textarea>
-<br><br>
-<button type="submit">Submit</button>
-<button type="reset">Reset</button>
-<button type="button" onclick="alert('Thank you for your feedback!')">Click Me</button>
-    </div>
+    <form action="submit.html" method="get">
+        <label>Course:
+            <select name="course">
+                <option value="">Select Course</option>
+                <option value="ECE">ECE</option>
+                <option value="B.Tech">B.Tech</option>
+                <option value="M.Tech">M.Tech</option>
+                <option value="BCA">BCA</option>
+                <option value="MCA">MCA</option>
+            </select>
+        </label><br><br>
+        <label for="feedback">Feedback:</label><br>
+        <textarea id="feedback" name="feedback" rows="5" cols="30" placeholder="Write here..."></textarea><br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button" onclick="alert('Thank you for your feedback!')">Click Me</button>
+    </form>
+    <p><a href="index.html">Back to Assignments Index</a></p>
 </body>
 </html>
