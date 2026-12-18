@@ -3,25 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Assignment 15</title>
+    <title>Assignment 15 - Personal Details Form</title>
 </head>
 <body>
     <fieldset>
-    <legend>Personal Details</legend>
-<label>Name: <input type="text" name="name" placeholder="Enter your name"></label>
-<br><br>
-<label>Email: <input type="email" name="email" placeholder="Enter your email"></label>
-<br><br>
-<label>Password: <input type="password" name="password" placeholder="Enter your password"></label>
-<br><br>
-<label>Gender: <input type="radio" name="gender" value="male"> Male
-<input type="radio" name="gender" value="female"> Female</label>
-<br><br>
-<label>Hobbies: <input type="checkbox" value="Reading">Reading
-<input type="checkbox" value="Codiing">Coding</label>
-<br><br>
-<label>DOB: <input type="date" name="dob"></label>
-
+        <legend>Personal Details</legend>
+        <form action="submit.html" method="get">
+            <label>Name: <input type="text" name="name" placeholder="Enter your name" required></label><br><br>
+            <label>Email: <input type="email" name="email" placeholder="Enter your email" required></label><br><br>
+            <label>Password: <input type="password" name="password" placeholder="Enter your password" required></label><br><br>
+            <span>Gender:</span>
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label><br><br>
+            <span>Hobbies:</span>
+            <label><input type="checkbox" name="hobby" value="Reading"> Reading</label>
+            <label><input type="checkbox" name="hobby" value="Coding"> Coding</label><br><br>
+            <label>DOB: <input type="date" name="dob"></label><br><br>
+            <button type="submit">Save</button>
+            <button type="reset">Reset</button>
+        </form>
     </fieldset>
+    <p><a href="index.html">Back to Assignments Index</a></p>
 </body>
 </html>
